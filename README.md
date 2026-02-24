@@ -1,82 +1,37 @@
 # Frontend Assignment -- React + Mantine UI
 
+Live Demo: https://frontend-assignment-mantine.vercel.app/\
+GitHub Repository:
+https://github.com/sharmaHarshit2000/frontend-assignment-mantine.git
+
 ## Overview
 
-This project is a responsive web application built using **React**,
-**Vite**, and **Mantine UI**, based on the provided Figma design. The
-implementation focuses on design accuracy, responsiveness, clean
-component architecture, and Mantine-first styling.
+This project is a responsive web application built using React, Vite,
+and Mantine UI based on the provided Figma design. The focus was on
+matching the design, ensuring responsiveness, and maintaining clean
+component structure.
 
 ## Tech Stack
 
--   React (with TypeScript)
+-   React (TypeScript)
 -   Vite
 -   Mantine UI
 -   Tabler Icons
--   CSS (minimal, only where Mantine cannot handle edge cases)
 
-## Features
+## Setup
 
--   Pixel-accurate implementation based on Figma
--   Fully responsive (desktop, tablet, mobile)
--   Reusable component architecture
--   Mantine theme system for consistent styling
--   Newsletter email validation (simple state management)
--   Accessible and clean UI components
+Install dependencies:
 
-## Project Structure
-
-    src/
-      components/
-        FeatureCard.tsx
-        TeamCard.tsx
-
-      sections/
-        HeaderHero.tsx
-        AffordablePackages.tsx
-        TeamCarousel.tsx
-        Newsletter.tsx
-        Footer.tsx
-
-      pages/
-        HomePage.tsx
-
-      theme.ts
-      main.tsx
-      App.tsx
-
-## Setup Instructions
-
-### 1. Install dependencies
-
-``` bash
 npm install
-```
 
-### 2. Run development server
+Run development server:
 
-``` bash
 npm run dev
-```
 
-The app will start at:
+Build for production:
 
-    http://localhost:5173
-
-### 3. Build for production (optional)
-
-``` bash
 npm run build
-```
 
-## Design Implementation Notes
-
--   Mantine components were used for all UI elements.
--   Mantine theme system ensures color and typography consistency.
--   Minimal custom CSS was used only for carousel scroll snapping and
-    hover animation.
--   Layout is fully responsive across breakpoints.
-
-## Author
+------------------------------------------------------------------------
 
 Frontend Assignment Submission
