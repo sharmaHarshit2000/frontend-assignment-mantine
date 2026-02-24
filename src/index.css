@@ -1,0 +1,43 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #ffffff;
+}
+
+/* Carousel row  */
+.carouselRow {
+  display: flex;
+  gap: 30px;
+
+  overflow-x: auto;
+  overflow-y: visible;
+  padding: 20px 0 30px;
+
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.carouselRow::-webkit-scrollbar {
+  display: none;
+}
+
+.carouselItem {
+  scroll-snap-align: start;
+  flex: 0 0 auto;
+}
+
+.learnMoreLink .arrow {
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+.learnMoreLink:hover .arrow {
+  transform: translateX(5px);
+}
