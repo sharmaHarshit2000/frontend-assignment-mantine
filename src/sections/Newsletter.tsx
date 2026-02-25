@@ -73,6 +73,7 @@ export function Newsletter() {
           <Stack gap={6} style={{ width: "100%", maxWidth: 688 }}>
             <Group gap={0} wrap="nowrap" style={{ height: 58 }}>
               <TextInput
+                type="email"
                 value={email}
                 onChange={(e) => setEmail(e.currentTarget.value)}
                 onBlur={() => setTouched(true)}
