@@ -12,13 +12,10 @@ export function FeatureCard({ iconSrc, title, description }: FeatureCardProps) {
   return (
     <Card
       radius={0}
-      w={{ base: "100%", sm: 249 }}
-      p="35px 40px"
+      w="100%"
       bg={theme.other.white}
-      style={{
-        boxShadow: "0px 13px 19px rgba(0,0,0,0.07)",
-        flexShrink: 0,
-      }}
+      p={{ base: 24, sm: "35px 40px" }} 
+      style={{ boxShadow: "0px 13px 19px rgba(0,0,0,0.07)" }}
     >
       <Stack gap={20}>
         <Box
@@ -31,7 +28,7 @@ export function FeatureCard({ iconSrc, title, description }: FeatureCardProps) {
             placeItems: "center",
           }}
         >
-          <Image src={iconSrc} w={32} h={32} fit="contain" />
+          <Image src={iconSrc} w={32} h={32} fit="contain" alt={title}/>
         </Box>
 
         <Text fw={700} fz={16} lh="24px" c={theme.other.textPrimary}>

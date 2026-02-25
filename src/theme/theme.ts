@@ -5,7 +5,6 @@ export const theme = createTheme({
   primaryColor: "brand",
 
   colors: {
-    // primary = #96BB7C
     brand: [
       "#f3f7f0",
       "#e7efdf",
