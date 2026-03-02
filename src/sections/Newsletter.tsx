@@ -123,11 +123,13 @@ export function Newsletter() {
               </Button>
             </Group>
 
-            {error && (
-              <Text fz={12} lh="16px" c="red">
-                {error}
-              </Text>
-            )}
+            <Box style={{ minHeight: 16 }}>
+              {error && (
+                <Text fz={12} lh="16px" c="red">
+                  {error}
+                </Text>
+              )}
+            </Box>
           </Stack>
         </Stack>
       </Container>
